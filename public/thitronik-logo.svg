@@ -1,0 +1,6 @@
+<svg width="300" height="64" viewBox="0 0 300 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 52L38 12L30 52H10Z" fill="#CE173A"/>
+  <path d="M32 52L52 12L48 52H32Z" fill="#E11D48"/>
+  <text x="64" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#13356F">THITRONIK</text>
+  <text x="64" y="56" font-size="12" font-family="Arial, sans-serif" fill="#1F2937">Alarmtechnik made in Germany</text>
+</svg>
